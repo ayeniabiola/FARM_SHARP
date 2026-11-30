@@ -18,16 +18,6 @@ The application consists of two main modules:
 
 ---
 
-## 📸 Screenshots
-
-### Market & 3-Month Forecast
-![Market and Forecast](assets/forecast.png)
-
-### ProfitWise Calculator
-![ProfitWise](assets/profitwise.png)
-
----
-
 ## ✨ Features
 
 * **3-Month Price Forecasting:** Uses an autoregressive `LinearRegression` model trained on log-transformed prices, cyclical month encodings (`month_sin`, `month_cos`), rolling averages, price lags, inflation, trust scores, and historical price spread.
@@ -43,13 +33,12 @@ The application consists of two main modules:
 ```text
 FARM_SHARP/
 ├── assets/
-│   ├── logo.png           # Application branding logo
-│   ├── forecast.png       # Screenshot of Market & Forecast view
-│   └── profitwise.png     # Screenshot of ProfitWise calculator
+│   └── logo.png           # Application branding logo
 ├── data/
 │   └── farmsharp.csv      # Historical Ilorin maize price dataset (World Bank/FAO)
 ├── app.py                 # Main Streamlit application & forecasting pipeline
 ├── requirements.txt       # Python dependencies
+├── LICENSE                # MIT License
 └── README.md              # Project documentation
 ```
 
@@ -114,4 +103,3 @@ The model uses `data/farmsharp.csv`, containing historical monthly maize price r
 ## 📄 License
 
 This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
-
